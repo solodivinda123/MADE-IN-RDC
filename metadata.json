@@ -1,0 +1,6 @@
+{
+  "name": "Made in RDCONGO Marketplace",
+  "description": "A premium full-stack e-commerce marketplace for local Congolese products (RDC), featuring advanced search and filtering, a professional vendor analytics portal, cart and localized checkout, and an intelligent AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
